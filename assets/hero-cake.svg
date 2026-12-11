@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" width="800" height="680">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E9D8"/>
+      <stop offset="55%" stop-color="#EDD8BF"/>
+      <stop offset="100%" stop-color="#DFC1A0"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#FFF7E8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFF7E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cakeBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7EFE4"/>
+      <stop offset="45%" stop-color="#FFFBF5"/>
+      <stop offset="100%" stop-color="#EBDAC6"/>
+    </linearGradient>
+    <linearGradient id="ganache" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B3322"/>
+      <stop offset="100%" stop-color="#331B11"/>
+    </linearGradient>
+    <linearGradient id="standGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4B48C"/>
+      <stop offset="50%" stop-color="#EBD3B3"/>
+      <stop offset="100%" stop-color="#B99265"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#3E2417" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Warm sunlit backdrop -->
+  <rect width="800" height="680" fill="url(#bgGrad)"/>
+  <circle cx="580" cy="140" r="340" fill="url(#sunGlow)"/>
+  <rect x="0" y="510" width="800" height="170" fill="#E3C8A8"/>
+  <line x1="0" y1="510" x2="800" y2="510" stroke="#CCA983" stroke-width="2"/>
+
+  <!-- Subtle arch frame in background -->
+  <path d="M 190 510 L 190 220 A 210 210 0 0 1 610 220 L 610 510 Z" fill="#FBF4EA" opacity="0.55"/>
+
+  <!-- Ceramic Cake Stand -->
+  <g filter="url(#softShadow)">
+    <ellipse cx="400" cy="548" rx="135" ry="22" fill="#B58E61"/>
+    <path d="M 360 462 L 440 462 L 465 544 L 335 544 Z" fill="url(#standGrad)"/>
+    <ellipse cx="400" cy="462" rx="225" ry="30" fill="#E5C8A3"/>
+    <ellipse cx="400" cy="456" rx="225" ry="28" fill="#FFF9F0"/>
+  </g>
+
+  <!-- Bottom Tier -->
+  <g>
+    <path d="M 225 340 L 225 450 A 175 24 0 0 0 575 450 L 575 340 Z" fill="url(#cakeBody)"/>
+    <ellipse cx="400" cy="340" rx="175" ry="24" fill="#FFFDF8"/>
+    <!-- Cocoa sponge peek lines -->
+    <path d="M 225 395 A 175 22 0 0 0 575 395" fill="none" stroke="#E2CBB2" stroke-width="2.5" opacity="0.6"/>
+  </g>
+
+  <!-- Top Tier -->
+  <g>
+    <path d="M 268 232 L 268 334 A 132 20 0 0 0 532 334 L 532 232 Z" fill="url(#cakeBody)"/>
+    <ellipse cx="400" cy="232" rx="132" ry="20" fill="#FFFDF8"/>
+  </g>
+
+  <!-- Rich Chocolate Ganache Drip -->
+  <path d="M 268 234
+           C 268 214, 532 214, 532 234
+           L 532 272
+           C 524 272, 520 302, 512 302
+           C 503 302, 502 262, 492 262
+           C 482 262, 478 314, 468 314
+           C 458 314, 456 266, 444 266
+           C 432 266, 430 296, 418 296
+           C 406 296, 405 258, 392 258
+           C 380 258, 376 318, 364 318
+           C 352 318, 350 264, 338 264
+           C 326 264, 322 292, 312 292
+           C 302 292, 300 262, 288 262
+           C 278 262, 274 282, 268 282 Z"
+        fill="url(#ganache)"/>
+  <ellipse cx="400" cy="232" rx="130" ry="18" fill="#4B281A"/>
+
+  <!-- Whipped Cream Swirls & Berries on Top -->
+  <g>
+    <circle cx="335" cy="222" r="16" fill="#FFFDF9"/>
+    <circle cx="368" cy="215" r="18" fill="#FFF9F0"/>
+    <circle cx="402" cy="212" r="19" fill="#FFFDF9"/>
+    <circle cx="436" cy="216" r="17" fill="#FFF9F0"/>
+    <circle cx="468" cy="223" r="15" fill="#FFFDF9"/>
+
+    <!-- Strawberries -->
+    <path d="M 358 190 C 370 175, 390 185, 384 208 C 378 220, 352 214, 358 190 Z" fill="#C93B2B"/>
+    <path d="M 365 184 L 372 192 L 380 184" fill="none" stroke="#4D6E3B" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M 418 186 C 432 174, 448 188, 442 208 C 435 220, 412 210, 418 186 Z" fill="#D44634"/>
+    <path d="M 426 181 L 432 189 L 440 182" fill="none" stroke="#4D6E3B" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Blueberries & Mint -->
+    <circle cx="395" cy="198" r="9" fill="#323F63"/>
+    <circle cx="408" cy="204" r="8" fill="#2A3554"/>
+    <circle cx="348" cy="208" r="7" fill="#323F63"/>
+    <path d="M 398 188 C 406 168, 424 170, 416 188 Z" fill="#5D7B48"/>
+    <path d="M 386 186 C 374 166, 392 162, 396 184 Z" fill="#6F8F57"/>
+
+    <!-- Gold leaf accents -->
+    <polygon points="342,265 350,259 354,270 345,274" fill="#D9A74A" opacity="0.9"/>
+    <polygon points="452,375 464,368 468,382 456,385" fill="#D9A74A" opacity="0.85"/>
+    <polygon points="298,388 308,382 311,394 301,396" fill="#D9A74A" opacity="0.8"/>
+  </g>
+
+  <!-- Scattered berries on cake stand -->
+  <circle cx="242" cy="462" r="9" fill="#323F63"/>
+  <circle cx="260" cy="467" r="7" fill="#2A3554"/>
+  <path d="M 540 446 C 552 434, 566 446, 560 462 C 554 472, 535 464, 540 446 Z" fill="#C93B2B"/>
+</svg>

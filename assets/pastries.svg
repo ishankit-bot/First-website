@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EBE0"/>
+      <stop offset="100%" stop-color="#E6D5C3"/>
+    </linearGradient>
+    <filter id="psh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3E2417" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="520" fill="url(#pbg)"/>
+  <!-- Marble veins -->
+  <path d="M 0 180 Q 220 140 420 210 T 800 170" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.45"/>
+  <path d="M 0 360 Q 300 320 560 390 T 800 350" fill="none" stroke="#D5C0AA" stroke-width="2.5" opacity="0.5"/>
+
+  <!-- Croissant -->
+  <g filter="url(#psh)" transform="translate(110, 140)">
+    <path d="M 20 120 C 30 40, 120 15, 195 35 C 245 50, 260 110, 225 145 C 185 120, 80 120, 20 120 Z" fill="#C97D38"/>
+    <path d="M 65 52 C 95 45, 130 50, 155 75" fill="none" stroke="#A65E22" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 110 38 C 145 38, 175 50, 195 85" fill="none" stroke="#A65E22" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 160 36 C 190 42, 212 62, 222 98" fill="none" stroke="#A65E22" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Chocolate Truffle Slice on Plate -->
+  <g filter="url(#psh)" transform="translate(420, 110)">
+    <ellipse cx="130" cy="180" rx="135" ry="42" fill="#FFFDF9"/>
+    <polygon points="55,155 210,120 210,178 55,190" fill="#462518"/>
+    <polygon points="55,155 170,95 210,120" fill="#633624"/>
+    <line x1="55" y1="170" x2="210" y2="144" stroke="#854C35" stroke-width="4"/>
+    <circle cx="155" cy="112" r="10" fill="#C93B2B"/>
+  </g>
+
+  <!-- Fruit Tart -->
+  <g filter="url(#psh)" transform="translate(260, 295)">
+    <ellipse cx="140" cy="110" rx="118" ry="34" fill="#D59A5A"/>
+    <ellipse cx="140" cy="96" rx="108" ry="28" fill="#FFF4D8"/>
+    <circle cx="105" cy="90" r="15" fill="#C93B2B"/>
+    <circle cx="140" cy="84" r="16" fill="#D94B38"/>
+    <circle cx="174" cy="92" r="14" fill="#C93B2B"/>
+    <circle cx="122" cy="105" r="9" fill="#323F63"/>
+    <circle cx="156" cy="106" r="9" fill="#323F63"/>
+    <path d="M 136 74 C 145 58, 162 62, 152 76 Z" fill="#5D7B48"/>
+  </g>
+</svg>

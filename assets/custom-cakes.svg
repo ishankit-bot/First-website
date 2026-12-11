@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7ECE1"/>
+      <stop offset="100%" stop-color="#E7D1BA"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#3A2116" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="520" fill="url(#cbg)"/>
+  <rect y="395" width="800" height="125" fill="#D8B998"/>
+
+  <!-- Two-tier bespoke floral cake -->
+  <g filter="url(#sh)">
+    <ellipse cx="400" cy="410" rx="185" ry="22" fill="#FFFDF9"/>
+    <path d="M 245 270 L 245 402 A 155 20 0 0 0 555 402 L 555 270 Z" fill="#FBF4EB"/>
+    <ellipse cx="400" cy="270" rx="155" ry="20" fill="#FFFDF9"/>
+
+    <path d="M 295 150 L 295 262 A 105 16 0 0 0 505 262 L 505 150 Z" fill="#FDF7EF"/>
+    <ellipse cx="400" cy="150" rx="105" ry="16" fill="#FFFDF9"/>
+  </g>
+
+  <!-- Floral buttercream piping -->
+  <g>
+    <circle cx="350" cy="144" r="18" fill="#E39789"/>
+    <circle cx="350" cy="144" r="9" fill="#C96A5B"/>
+    <circle cx="395" cy="136" r="22" fill="#F0B8A8"/>
+    <circle cx="395" cy="136" r="10" fill="#D47868"/>
+    <circle cx="442" cy="145" r="17" fill="#E39789"/>
+    <circle cx="442" cy="145" r="8" fill="#C96A5B"/>
+
+    <!-- Cascade flowers -->
+    <circle cx="322" cy="264" r="18" fill="#F0B8A8"/>
+    <circle cx="322" cy="264" r="8" fill="#D47868"/>
+    <circle cx="355" cy="285" r="15" fill="#E39789"/>
+    <circle cx="355" cy="285" r="7" fill="#C96A5B"/>
+    <circle cx="465" cy="365" r="20" fill="#F0B8A8"/>
+    <circle cx="465" cy="365" r="9" fill="#D47868"/>
+
+    <!-- Sage leaves -->
+    <path d="M 328 134 C 312 120, 314 142, 332 144 Z" fill="#6F8A5E"/>
+    <path d="M 462 136 C 478 122, 476 144, 458 146 Z" fill="#6F8A5E"/>
+    <path d="M 300 264 C 282 252, 286 276, 304 274 Z" fill="#6F8A5E"/>
+    <path d="M 488 360 C 508 350, 504 374, 484 372 Z" fill="#6F8A5E"/>
+  </g>
+</svg>

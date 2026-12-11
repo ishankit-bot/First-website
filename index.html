@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CakeBazar: Artisan Bakery &amp; Patisserie, Bharatpur-10, Chitwan</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <meta
+    name="description"
+    content="CakeBazar bakery and patisserie in Bharatpur-10, Chitwan, Nepal. Freshly baked celebration cakes, eggless pastries, sourdough breads, and coffee daily."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span>Freshly baked every morning at 7:00 AM in <strong>Bharatpur-10, Chitwan</strong></span>
+      <span class="dot-sep" aria-hidden="true">•</span>
+      <span>Same-day cake delivery across Bharatpur &amp; Narayangarh</span>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="CakeBazar Home">
+        <span class="brand-mark" aria-hidden="true">CB</span>
+        <span class="brand-text">
+          <strong>CakeBazar</strong>
+          <small>Bharatpur-10, Chitwan</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#menu">Menu</a>
+        <a href="#custom-cakes">Custom Cakes</a>
+        <a href="#story">Our Story</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#custom-cakes" class="btn btn-outline btn-sm hide-mobile">Order Custom Cake</a>
+        <button
+          type="button"
+          class="cart-trigger"
+          id="open-cart-btn"
+          aria-label="Open order bag"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#menu">Menu</a>
+      <a href="#custom-cakes">Custom Cakes</a>
+      <a href="#story">Our Story</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#custom-cakes" class="btn btn-primary btn-block">Order Custom Cake</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Bakery &amp; Patisserie, Chitwan
+          </div>
+          <h1>Fresh cakes &amp; warm pastries in <em>Bharatpur-10.</em></h1>
+          <p class="hero-lead">
+            Belgian chocolate truffles, eggless celebration cakes, morning croissants, and Himalayan coffee baked fresh daily in Chitwan.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-primary">Explore Daily Menu</a>
+            <a href="#custom-cakes" class="btn btn-secondary">Design a Custom Cake</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-cake.svg"
+              alt="Artisan celebration layer cake with whipped vanilla buttercream and fresh berries at CakeBazar"
+            />
+            <div class="floating-card">
+              <span class="floating-badge">Signature Cake</span>
+              <strong>Belgian Truffle &amp; Berry</strong>
+              <span>1 lb to 5 lb, ready in 2 hrs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Specialty Strip -->
+    <section class="specialty-strip" aria-label="Bakery Highlights">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <span class="strip-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </span>
+          <div>
+            <strong>Real Butter &amp; Belgian Cocoa</strong>
+            <p>Zero artificial premixes, with honest ingredients in every sponge and pastry.</p>
+          </div>
+        </div>
+        <div class="strip-item">
+          <span class="strip-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg>
+          </span>
+          <div>
+            <strong>Custom Celebration Cakes</strong>
+            <p>Birthdays, weddings, pasni &amp; anniversaries crafted to your theme.</p>
+          </div>
+        </div>
+        <div class="strip-item">
+          <span class="strip-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <strong>Chitwan Same-Day Dispatch</strong>
+            <p>Chilled delivery across Bharatpur-10, Chaubiskothi, Hakimchowk &amp; Narayangarh.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">Fresh From Our Ovens</span>
+            <h2>Our Daily Menu</h2>
+          </div>
+          <p class="section-sub">
+            All prices in Nepali Rupees (Rs.). Most signature cakes are available in <strong>eggless</strong> options upon request.
+          </p>
+        </div>
+
+        <!-- Filter Tabs + Search -->
+        <div class="menu-controls">
+          <div class="filter-tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" class="filter-tab active" data-category="all" role="tab" aria-selected="true">All Items</button>
+            <button type="button" class="filter-tab" data-category="cakes" role="tab" aria-selected="false">Signature Cakes</button>
+            <button type="button" class="filter-tab" data-category="pastries" role="tab" aria-selected="false">Pastries &amp; Tarts</button>
+            <button type="button" class="filter-tab" data-category="breads" role="tab" aria-selected="false">Breads &amp; Savories</button>
+            <button type="button" class="filter-tab" data-category="drinks" role="tab" aria-selected="false">Coffee &amp; Tea</button>
+          </div>
+
+          <label class="eggless-toggle">
+            <input type="checkbox" id="eggless-filter" />
+            <span>Eggless options only</span>
+          </label>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Cake Builder & Inquiry Section -->
+    <section class="section custom-cakes-section" id="custom-cakes">
+      <div class="container custom-grid">
+        <div class="custom-showcase">
+          <span class="section-kicker">Bespoke Patisserie</span>
+          <h2>Custom Cakes for Every Celebration in Chitwan</h2>
+          <p>
+            Planning a birthday surprise in Bharatpur, a wedding reception, or a family gathering? Share your flavor, weight, and message so our pastry chefs can craft your centerpiece cake.
+          </p>
+
+          <div class="custom-photo-card">
+            <img
+              src="assets/custom-cakes.svg"
+              alt="Two-tier floral buttercream celebration cake crafted at CakeBazar"
+            />
+          </div>
+
+          <ul class="custom-perks">
+            <li><strong>2-Hour Express Cakes:</strong> Classic truffle, black forest, and red velvet ready fast.</li>
+            <li><strong>Custom Photo &amp; Theme Cakes:</strong> 24-hour notice for fondant or tiered designs.</li>
+            <li><strong>Eggless &amp; Less-Sugar:</strong> Available across all custom flavors at no extra charge.</li>
+          </ul>
+        </div>
+
+        <div class="custom-form-card">
+          <div class="form-card-header">
+            <h3>Request &amp; Estimate Your Cake</h3>
+            <p>Instant NPR estimate. Confirm by phone.</p>
+          </div>
+
+          <form id="custom-cake-form" class="cake-form">
+            <div class="form-row two-col">
+              <div class="form-field">
+                <label for="cake-occasion">Occasion</label>
+                <select id="cake-occasion" name="occasion" required>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Anniversary">Anniversary</option>
+                  <option value="Wedding / Engagement">Wedding / Engagement</option>
+                  <option value="Pasni / Baby Shower">Pasni / Baby Shower</option>
+                  <option value="Corporate / Farewell">Corporate / Farewell</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="cake-weight">Weight / Size</label>
+                <select id="cake-weight" name="weight" required>
+                  <option value="1" data-multiplier="1">1 lb (Serves 6–8)</option>
+                  <option value="2" data-multiplier="1.9" selected>2 lb (Serves 12–16)</option>
+                  <option value="3" data-multiplier="2.8">3 lb (Serves 20–25)</option>
+                  <option value="5" data-multiplier="4.6">5 lb Two-Tier (Serves 35–45)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="form-field">
+                <label for="cake-flavor">Flavor</label>
+                <select id="cake-flavor" name="flavor" required>
+                  <option value="Belgian Chocolate Truffle" data-base="1150">Belgian Chocolate Truffle (Rs. 1,150/lb)</option>
+                  <option value="Classic Black Forest" data-base="950">Classic Black Forest (Rs. 950/lb)</option>
+                  <option value="Red Velvet Cream Cheese" data-base="1200">Red Velvet Cream Cheese (Rs. 1,200/lb)</option>
+                  <option value="White Forest &amp; Berry" data-base="1000">White Forest &amp; Berry (Rs. 1,000/lb)</option>
+                  <option value="Rasmalai Tres Leches" data-base="1250">Rasmalai Tres Leches (Rs. 1,250/lb)</option>
+                  <option value="Butterscotch Praline" data-base="980">Butterscotch Praline (Rs. 980/lb)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="cake-diet">Egg Preference</label>
+                <select id="cake-diet" name="diet">
+                  <option value="Regular">Regular (With Egg)</option>
+                  <option value="Eggless">100% Eggless</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="form-field">
+                <label for="cake-date">Pickup / Delivery Date</label>
+                <input type="date" id="cake-date" name="date" required />
+              </div>
+              <div class="form-field">
+                <label for="customer-phone">Phone Number</label>
+                <input type="tel" id="customer-phone" name="phone" placeholder="98XXXXXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="cake-message">Message on Cake &amp; Design Notes</label>
+              <textarea
+                id="cake-message"
+                name="message"
+                rows="3"
+                placeholder='e.g. "Happy Birthday Aarav!" with pastel blue buttercream and gold sprinkles'
+              ></textarea>
+            </div>
+
+            <div class="estimate-box">
+              <div>
+                <span class="estimate-label">Estimated Total</span>
+                <small>Final price confirmed after design review</small>
+              </div>
+              <strong class="estimate-price" id="cake-estimate">Rs. 2,185</strong>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Custom Cake Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story & Craft Section -->
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-media-stack">
+          <div class="story-img-main">
+            <img
+              src="assets/cafe-interior.svg"
+              alt="Inside CakeBazar bakery cafe in Bharatpur-10, Chitwan"
+            />
+          </div>
+          <div class="story-img-accent">
+            <img
+              src="assets/pastries.svg"
+              alt="Fresh croissants, chocolate truffle slices, and fruit tarts at CakeBazar"
+            />
+          </div>
+        </div>
+
+        <div class="story-content">
+          <span class="section-kicker">Our Bakery in Chitwan</span>
+          <h2>Baked with neighborhood warmth in Bharatpur-10.</h2>
+          <p>
+            CakeBazar started with a simple promise: to bring patisserie-grade cakes, flaky laminated pastries, and warm artisan breads to the heart of Bharatpur without shortcuts.
+          </p>
+          <p>
+            Every morning before Bharatpur wakes up, our bakers whisk fresh dairy cream, temper real dark chocolate, and pull golden croissants from the deck ovens. Whether you’re stopping by for a morning espresso near Chaubiskothi or ordering a centerpiece wedding cake, you’ll taste the difference of made-from-scratch baking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Delivery Section -->
+    <section class="section visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info">
+          <span class="section-kicker">Visit or Order</span>
+          <h2>Find CakeBazar in Bharatpur-10</h2>
+          <p>
+            Drop in for a slice and freshly brewed coffee, pick up your pre-ordered celebration cake, or schedule doorstep delivery anywhere in Chitwan.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <strong>Bakery Address</strong>
+              <p>CakeBazar Patisserie<br />Bharatpur-10, Chitwan 44200, Nepal<br /><span class="muted">Near Chaubiskothi / Bypass Road</span></p>
+            </div>
+            <div class="info-card">
+              <strong>Opening Hours</strong>
+              <p>Sunday – Saturday (Open Daily)<br />7:00 AM – 8:30 PM</p>
+            </div>
+            <div class="info-card">
+              <strong>Order Desk &amp; Delivery</strong>
+              <p>Phone: <a href="tel:+97756520000">+977 56-520000</a><br />Email: <a href="mailto:hello@cakebazar.com.np">hello@cakebazar.com.np</a></p>
+            </div>
+            <div class="info-card">
+              <strong>Delivery Zones</strong>
+              <p>Bharatpur-10, Hakimchowk, Chaubiskothi, Narayangarh, Pulchowk &amp; Gaindakot</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-visual">
+            <div class="map-pin-badge">
+              <span class="pin-dot" aria-hidden="true"></span>
+              <div>
+                <strong>CakeBazar Bakery</strong>
+                <small>Bharatpur-10, Chitwan</small>
+              </div>
+            </div>
+            <div class="map-roads" aria-hidden="true">
+              <div class="road road-h"></div>
+              <div class="road road-v"></div>
+              <span class="landmark l1">Chaubiskothi</span>
+              <span class="landmark l2">Bharatpur-10</span>
+              <span class="landmark l3">Bypass Road</span>
+            </div>
+          </div>
+          <div class="map-card-footer">
+            <div>
+              <strong>Need directions?</strong>
+              <span>Easy parking &amp; takeaway counter</span>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Bharatpur+10+Chitwan+Nepal"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
+            >
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-logo">
+          <span class="brand-mark" aria-hidden="true">CB</span>
+          <span class="brand-text">
+            <strong>CakeBazar</strong>
+            <small>Bharatpur-10, Chitwan</small>
+          </span>
+        </a>
+        <p>Artisan cakes, flaky pastries, and specialty coffee baked fresh daily in Chitwan, Nepal.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <a href="#menu">Daily Menu</a>
+          <a href="#custom-cakes">Custom Cakes</a>
+          <a href="#story">Our Story</a>
+          <a href="#visit">Visit Us</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+        <div>
+          <h4>Location</h4>
+          <span>Bharatpur-10, Chitwan</span>
+          <span>Open Daily: 7 AM to 8:30 PM</span>
+          <span>+977 56-520000</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> CakeBazar, Bharatpur-10, Chitwan. All rights reserved.</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a></span>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Order Bag Drawer -->
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    aria-label="Your Order Bag"
+    aria-hidden="true"
+  >
+    <div class="cart-header">
+      <div>
+        <h3>Your Order Bag</h3>
+        <span class="cart-subtitle">Bharatpur-10 Pickup or Chitwan Delivery</span>
+      </div>
+      <button type="button" class="icon-btn" id="close-cart-btn" aria-label="Close order bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cart-body" id="cart-items">
+      <!-- Populated dynamically -->
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="fulfillment-toggle" role="group" aria-label="Order fulfillment method">
+        <button type="button" class="fulfillment-btn active" data-mode="pickup">Store Pickup (Free)</button>
+        <button type="button" class="fulfillment-btn" data-mode="delivery">Chitwan Delivery (+Rs. 100)</button>
+      </div>
+
+      <div class="cart-summary-rows">
+        <div>
+          <span>Subtotal</span>
+          <span id="cart-subtotal">Rs. 0</span>
+        </div>
+        <div id="delivery-fee-row" hidden>
+          <span>Delivery (Bharatpur / Narayangarh)</span>
+          <span>Rs. 100</span>
+        </div>
+        <div class="total-row">
+          <strong>Total</strong>
+          <strong id="cart-total">Rs. 0</strong>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="checkout-btn">
+        Place Order Request
+      </button>
+    </div>
+  </aside>
+
+  <!-- Confirmation Modal / Toast -->
+  <div class="modal-backdrop" id="order-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-icon" aria-hidden="true">✓</div>
+      <h3 id="modal-title">Order Request Received!</h3>
+      <p id="modal-body"></p>
+      <button type="button" class="btn btn-primary" id="close-modal-btn">Back to CakeBazar</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
